@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vprotsjuk.github.io/maska-piano-pages/sitemap.xml
