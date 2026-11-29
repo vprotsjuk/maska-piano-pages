@@ -1,8 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0b0c">
 <!-- Published 2026-11-29, release day of 1.0 (store link, downloadUrl/installUrl, apple-itunes-app). "offers" is 1.0's price,
      Free. Check every answer against the build that ships; the FAQ text and the JSON-LD must say the same. -->
+<!-- Redesign 2026-11-29 (landing-redo): same words, same JSON-LD; layout, pictures and type only.
+     Images live in img/ next to this file; publish the folder with the page. -->
 <title>Maska Piano: Play by Ear. A piano that hears your key</title>
 <meta name="description" content="Maska Piano listens to what you play, works out the key, and dims the piano keys that would clash; they still play. Sing a melody and see its notes, play along with a friend’s guitar, tune your strings. Free, no ads, nothing to buy inside, works offline.">
 <link rel="canonical" href="https://vprotsjuk.github.io/maska-piano-pages/">
@@ -10,7 +13,13 @@
 <meta property="og:description" content="Play by ear. The piano lights the way. Sing a tune and see its notes, play along with a friend, tune your strings. Free, works offline.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vprotsjuk.github.io/maska-piano-pages/">
+<meta property="og:image" content="https://vprotsjuk.github.io/maska-piano-pages/img/01-play-by-light-1600.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="754">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6839497445">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -222,84 +231,220 @@
 }
 </script>
 <style>
-:root{--bg:#0b0b0c;--fg:#ede4cc;--dim:#a39a85;--line:#2a2724;--acc:#cda53e;--wine:#5a1f2a}
+/* Maska Piano palette: black lacquer, ivory, one gold. Everything flat: no gradients, glows or decorative shadows. */
+:root{
+  --lacquer:#0b0b0c;      /* the app's body */
+  --lacquer-2:#131211;    /* black keys, panels */
+  --rule-dark:#2a2724;
+  --ivory:#ede4cc;        /* text on lacquer */
+  --ivory-dim:#a39a85;
+  --gold:#cda53e;         /* the one gold */
+  --sticker:#b8963f;      /* gold sticker on a black key */
+  --cream:#fbf0d2;        /* the home note */
+  --lit:#c2b99f;          /* a lit white key */
+  --felt:#30181a;         /* a dimmed white key, wine felt */
+  --felt-black:#200f11;   /* a dimmed black key */
+  /* paper sections (light) */
+  --paper:#f5efe3;
+  --paper-ink:#1b1916;
+  --paper-dim:#5f584b;
+  --paper-rule:#ddd3bd;
+  --link-ink:#1b1916;
+  --didot:"Didot","Bodoni 72","Bodoni 72 Oldstyle","Bodoni MT","Bodoni Moda",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#151412;--paper-ink:#ede4cc;--paper-dim:#a39a85;--paper-rule:#2e2a25;--link-ink:#ede4cc}
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:3rem 1rem 4rem}
-h1{font:600 2.4rem/1.15 "New York",Georgia,serif;margin:0 0 .3rem}
-.lede{font:1.2rem/1.5 "New York",Georgia,serif;margin:.2rem 0 1.4rem}
-h2{font-weight:600;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:2.4rem 0 .5rem}
-h3{font:600 1.08rem/1.4 "New York",Georgia,serif;margin:1.5rem 0 .3rem}
-p,li{color:var(--fg)}.dim{color:var(--dim)}
-ul{padding-left:1.3rem}li{margin:.35rem 0}
-a{color:var(--acc)}
-.store{display:inline-block;margin:.4rem 0 .2rem;padding:.7rem 1.2rem;border:2px solid var(--acc);border-radius:10px;color:var(--acc);text-decoration:none;font-weight:600}
-.keys{display:flex;gap:4px;margin:1.6rem 0 .4rem;height:64px}
-.keys span{flex:1;background:var(--fg);border-radius:0 0 5px 5px}
-.keys span.off{background:var(--wine)}
-.keys span.home{background:var(--acc)}
-hr{border:0;border-top:1px solid var(--line);margin:2.4rem 0}
-footer{font-size:.95rem}
-</style></head><body><main>
-<h1>Maska Piano</h1>
-<p class="lede"><strong>Play by ear. The piano lights the way.</strong> Maska Piano listens to what you play, works out the key, and dims the keys that would clash. They still play; the lit ones are simply the ones that sound good together, so a tune comes together even with one finger.</p>
-<div class="keys" aria-hidden="true"><span class="home"></span><span></span><span class="off"></span><span></span><span></span><span class="off"></span><span></span><span></span></div>
-<p class="dim">Sing a melody and see its notes, play along with a friend’s guitar, tune your strings. Free, no ads, nothing to buy inside, works offline.</p>
-<p><a class="store" href="https://apps.apple.com/app/id6839497445">Download on the App Store</a></p>
-<h2>What you can do</h2>
-<ul>
-<li><strong>Hints.</strong> The piano hears your key. Keys that fit stay lit, the rest go darker and still play. One key glows: home. Three levels on the Hints button: III for the most help, II for less, I for a plain piano.</li>
-<li><strong>Melody.</strong> Sing or hum a tune on “pa pa pa” and get its notes. Play them back, fix a note, keep it as a song.</li>
-<li><strong>Match.</strong> A friend plays a guitar or an accordion. Their notes light up on your keys, and the piano tunes itself to them.</li>
-<li><strong>Solfège.</strong> Sing, and your voice lights up the keys: your range, right on the keyboard. Play a key, sing it back; it turns gold when you land on it.</li>
-<li><strong>Tuner.</strong> Guitar, ukulele, violin and 56 more. Pluck a string: tighten, loosen, gold. On to the next one by itself.</li>
-<li><strong>Nothing gets lost.</strong> Just played keeps your last ten minutes, even if you never tapped record: save the best part as a song. ● records from start to stop. Share a song as a sound file or a MIDI file. 12 classic pieces play themselves on the keys.</li>
-<li><strong>37 instruments.</strong> From grand, upright and electric pianos, organ, accordion and voices to guitar, violin, flute, kalimba, handpan, music box and a drum machine, in a room, a hall or a church.</li>
-</ul>
-<h2>Questions</h2>
-<h3>Is there an iPhone app where I can sing and see the notes?</h3>
-<p>Yes. In Maska Piano tap <strong>Ear</strong>, then <strong>Melody</strong>, and sing on “pa pa pa”, one “pa” for each note. Your voice draws a gold line while you sing; when you stop, it turns into notes, dots you can see and hear. Play it back, slow it down, drag a note that landed wrong, and keep it with your songs. Rather not sing? Play the tune on a guitar or a flute near the phone.</p>
-<h3>I can hum a melody but can’t play. Can an app turn my humming into notes?</h3>
-<p>That’s what Melody is for. Sing the tune on “pa pa pa”, one “pa” for each note, even if you usually just hum it; humming works too if every note gets its own start. The tune plays back on the keys, so you can follow it and try it yourself, slower if you like.</p>
-<h3>Is there a piano app that tunes itself to my guitar or accordion?</h3>
-<p>Yes: Maska Piano’s <strong>Match</strong>. Let your friend play near the phone. Their notes light up on your keys, and in the pauses the piano tunes itself to their instrument when it sits 10 cents or more off, up to a quarter tone. A gold plate shows the piano’s A, like “A 432”, and the two of you play in tune together.</p>
-<h3>How do I play along with an instrument that is out of tune?</h3>
-<p>Tune the piano to it, not the other way round. In Maska Piano tap <strong>Ear</strong> › <strong>Match</strong> and let the instrument play a few notes. The piano follows its tuning, up to a quarter tone, and keeps it until you go back to normal tuning. A voice lights the notes but almost never retunes the piano.</p>
-<h3>Is there a piano app tuned to A 432 Hz?</h3>
-<p>Maska Piano sets its A anywhere from 415 to 453 Hz, tenths allowed: 432, 442, or 415 for baroque. Tap the A on the Tuner’s strip, type the number, tap ✓, and the whole piano takes that tuning. Match can also pick it up from an instrument that’s already tuned that way.</p>
-<h3>Can I tune my piano app to another instrument?</h3>
-<p>That’s Maska Piano’s <strong>Match</strong>. Let a friend play an accordion or a guitar near the phone. Each note they play lights up on your keys, and in the pauses the piano tunes itself to their instrument; a gold plate shows its A, like “A 432”. Then you play together. A voice lights the notes too, but almost never retunes the piano. To tune a string instrument to the piano instead, use the Tuner.</p>
-<h3>Does it have a guitar tuner? Ukulele? Violin?</h3>
-<p>Yes. The <strong>Tuner</strong> has 59 instruments and 166 tunings: guitar, bass, ukulele, violin, cello, mandolin, 12-string and more, with other tunings like Drop D or Low G. It walks you string by string, and the string’s note shows in gold on the piano. Pluck it and the Tuner tells you plainly: “Tighten the string” or “Loosen the string”. When it’s right, it turns gold, a soft note rings (on iPhone, a little buzz too), and it moves on to the next string by itself. “Any instrument” shows the nearest note, the cents and the Hz of any sound with a pitch, like a voice or a flute, and you can set the piano’s A from 415 to 453 Hz. You can also check a real piano, note by note.</p>
-<h3>Is there a piano app that shows which notes to play?</h3>
-<p>Maska Piano doesn’t tell you what to play; it shows you what fits. As you play, it hears the key you’re in, the family of notes your tune keeps coming home to, and keeps those piano keys lit. The ones that would clash go darker under felt and still play. After three different notes one key glows warm: the home note, where a tune feels finished. You choose the tune; the light shows you the smooth road.</p>
-<h3>Can I practice singing in tune?</h3>
-<p>Yes, with <strong>Solfège</strong>. Play a key and sing it back: it turns bright gold when your voice lands on the note. Or sing a row of notes in order, step by step. A soft light follows your voice along the piano keys. No grades, no red marks.</p>
-<h3>Can I see my vocal range?</h3>
-<p>Yes, on the keys themselves. In <strong>Solfège</strong> you sing, and your voice lights the real keys of a piano, from your lowest note to your highest.</p>
-<h3>Is it a piano lesson app?</h3>
-<p>No. There are no lessons, scores or streaks. It’s a piano you can play by ear from the first minute, with one finger if you like.</p>
-<h3>What instruments does it have?</h3>
-<p>37 instruments: grand, upright, soft and electric pianos, harpsichord, organ, harmonium, accordion, choir and four solo voices, guitar, ukulele, harp, zither, kalimba, violin, strings, double bass, bass guitar, flute, saxophone, trumpet, French horn, harmonica, celesta, marimba, vibraphone, glockenspiel, handpan, music box, soft pad, pluck, sub bass and a drum machine.</p>
-<h3>Does it have a metronome?</h3>
-<p>Yes, one you can see: a gold flash each bar, and a click if you want one.</p>
-<h3>Is there a piano app that keeps what I just played?</h3>
-<p>Yes. Maska Piano keeps your last ten minutes of playing in “Just played”, even if you never tapped record. Played something good and forgot to record? Open ▶ › Just played, choose how many minutes, tap <strong>Save</strong>, then drag the scissors in the editor to keep only the best part. It becomes a song of its own, and Just played stays as it was.</p>
-<h3>Can a piano app record automatically?</h3>
-<p>Maska Piano does. Everything you play is kept for ten minutes without pressing anything, on the device only. Save the part you want as a song, or tap ● to record from start to stop.</p>
-<h3>Can I record and share what I play?</h3>
-<p>Tap ● to record, or just play: your last ten minutes wait in “Just played”. Share a song as a sound file or a MIDI file, and open a MIDI file to play it on the keys.</p>
-<h3>Is it free? Does it need the internet? Are there ads or an account?</h3>
-<p>It’s free. No internet, no ads, no account, no subscription, nothing to buy inside. It works in Airplane Mode, and your songs stay on your device.</p>
-<h3>Is my voice recorded?</h3>
-<p>No. The microphone listens only while Ear is on. The sound is worked out on the device and then erased. Your voice is never kept or sent; only the notes are kept. See the <a href="privacy/">Privacy Policy</a>.</p>
-<h3>Which devices?</h3>
-<p>iPhone, held sideways, and iPad, any way up. iOS 26 or iPadOS 26, or later.</p>
-<h3>A home concert?</h3>
-<p>That’s the idea. Tune the guitar, let a friend play, sing the tune you’ve been humming all day, then play it yourself under the light, with one finger.</p>
-<hr>
-<footer>
-<p><a class="store" href="https://apps.apple.com/app/id6839497445">Download on the App Store</a></p>
-<p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy Policy</a> &middot; <a href="mailto:maska.piano.app@gmail.com">maska.piano.app@gmail.com</a></p>
-</footer>
-</main></body></html>
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lacquer);color:var(--ivory);font:17px/1.6 var(--sans)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+@media (min-width:700px){.wrap{padding:0 2rem}}
+
+/* ---------- Hero: the lacquer body ---------- */
+.hero{background:var(--lacquer);text-align:center;padding:3.2rem 0 0}
+.icon{width:96px;height:96px;margin:0 auto 1.4rem;border-radius:22px}
+h1{font:400 clamp(3rem,11vw,5.6rem)/1 var(--didot);color:var(--gold);margin:0;letter-spacing:.005em}
+.tagline{font:400 clamp(1.45rem,4.6vw,2.25rem)/1.2 var(--didot);color:var(--ivory);margin:.9rem auto 0;max-width:36rem}
+.tagline strong{font-weight:400}
+.lede{max-width:36rem;margin:1.3rem auto 0;color:var(--ivory);font-size:1.06rem}
+.dim{color:var(--ivory-dim)}
+.hero .dim{max-width:36rem;margin:.8rem auto 0;font-size:.98rem}
+.cta{margin:1.8rem 0 2.4rem}
+.shot{background:var(--lacquer);border-radius:18px;overflow:hidden;border:1px solid var(--rule-dark)}
+.shot img{width:100%}
+.hero .shot{max-width:64rem;margin:0 auto;border-radius:20px 20px 0 0;border-bottom:0}
+
+/* ---------- App Store badge ----------
+   Apple's official black badge (developer.apple.com, 2026-11-29); never recolour or animate. Was a PLACEHOLDER: Replace the <span class="badge-ph"> inside each .store link with Apple's official
+   "Download on the App Store" badge (black, US-UK English SVG from Apple's App Store marketing
+   guidelines page), as an <img src="img/app-store-badge.svg" alt="Download on the App Store" height="54">.
+   Do not recolour, animate or redraw it; keep clear space of a quarter of its height around it. */
+.store{display:inline-block;text-decoration:none;line-height:0}
+.badge{display:block;height:54px;width:auto}
+.badge-ph{display:inline-flex;flex-direction:column;justify-content:center;align-items:flex-start;height:54px;padding:0 1.15rem;
+  background:#000;color:#fff;border:1px solid #a6a6a6;border-radius:10px;font:500 .7rem/1.15 var(--sans);text-align:left}
+.badge-ph b{font:600 1.32rem/1.05 var(--sans);letter-spacing:-.01em}
+
+/* ---------- The keyboard band: one octave as the app lights it ---------- */
+.band{background:var(--lacquer);padding:0}
+.band svg{display:block;width:100%;height:64px}
+
+/* ---------- Paper sections ---------- */
+.paper{background:var(--paper);color:var(--paper-ink)}
+.paper a{color:var(--link-ink)}
+.section{padding:4.2rem 0 3rem}
+@media (min-width:900px){.section{padding:6rem 0 4.5rem}}
+.kicker{display:block;width:44px;height:3px;background:var(--gold);margin:0 0 1.1rem}
+h2{font:400 clamp(2.2rem,6.5vw,3.4rem)/1.05 var(--didot);margin:0 0 2.6rem}
+.center{text-align:center}.center .kicker{margin-left:auto;margin-right:auto}
+
+/* Features: picture and words side by side, alternating */
+.feats{list-style:none;margin:0;padding:0}
+.feat{display:grid;grid-template-columns:minmax(0,1fr);gap:1.3rem;padding:0 0 3.2rem;margin:0 0 3.2rem;border-bottom:1px solid var(--paper-rule)}
+.feat:last-child{border-bottom:0;margin-bottom:0}
+.feat-head{display:flex;align-items:center;gap:.85rem;margin:0 0 .6rem}
+.feat-head img{width:48px;height:48px;flex:none}
+.feat h3{font:400 2rem/1.1 var(--didot);margin:0}
+.feat p{margin:0;color:var(--paper-ink);font-size:1.04rem}
+.pair{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
+@media (min-width:900px){
+  .feat{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:3.2rem;align-items:center;padding-bottom:4.2rem;margin-bottom:4.2rem}
+  .feat .words{order:2}
+  .feat:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .feat:nth-child(even) .words{order:0}
+  .feat h3{font-size:2.5rem}
+  .feat p{font-size:1.12rem}
+  .feat-head img{width:56px;height:56px}
+}
+
+/* Questions: one column, the answer under its question */
+.faq{max-width:46rem;margin:0 auto}
+.faq details{border-top:1px solid var(--paper-rule)}
+.faq details:last-child{border-bottom:1px solid var(--paper-rule)}
+.faq summary{list-style:none;cursor:pointer;display:flex;gap:1rem;align-items:baseline;justify-content:space-between;padding:1.15rem 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{font:400 1.32rem/1.3 var(--didot);margin:0}
+.faq summary::after{content:"+";flex:none;font:400 1.6rem/1 var(--sans);color:var(--gold);width:1.2rem;text-align:center}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 1.4rem;color:var(--paper-ink);max-width:40rem}
+
+/* ---------- Closing: back to lacquer ---------- */
+.close{background:var(--lacquer);text-align:center;padding:4rem 0 2.6rem}
+.close .icon{width:72px;height:72px;border-radius:16px;margin-bottom:1rem}
+.close .name{font:400 2.4rem/1 var(--didot);color:var(--gold);margin:0 0 1.6rem}
+footer{color:var(--ivory-dim);font-size:.95rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--rule-dark)}
+footer a{color:var(--ivory)}
+footer p{margin:.3rem 0}
+</style></head><body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="img/icon-256.png" width="96" height="96" alt="">
+    <h1>Maska Piano</h1>
+    <p class="tagline"><strong>Play by ear. The piano lights the way.</strong></p>
+    <p class="lede">Maska Piano listens to what you play, works out the key, and dims the keys that would clash. They still play; the lit ones are simply the ones that sound good together, so a tune comes together even with one finger.</p>
+    <p class="dim">Sing a melody and see its notes, play along with a friend’s guitar, tune your strings. Free, no ads, nothing to buy inside, works offline.</p>
+    <p class="cta"><a class="store" href="https://apps.apple.com/app/id6839497445"><img class="badge" src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></p>
+    <div class="shot"><img src="img/01-play-by-light-1600.jpg" srcset="img/01-play-by-light-800.jpg 800w, img/01-play-by-light-1600.jpg 1600w" sizes="(min-width:72rem) 64rem, calc(100vw - 2rem)" width="1600" height="754" alt="Maska Piano on iPhone: the keys of the tune lit in ivory, the rest darker under wine felt, the home key glowing cream" fetchpriority="high"></div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true">
+  <!-- One octave as the app lights a tune in E major: lit ivory, home in cream, the rest under wine felt; black keys with gold stickers. Flat. -->
+  <svg width="100%" height="64">
+    <defs><pattern id="oct" width="168" height="64" patternUnits="userSpaceOnUse"><rect x="1" y="0" width="22" height="64" fill="#30181a"/><rect x="25" y="0" width="22" height="64" fill="#30181a"/><rect x="49" y="0" width="22" height="64" fill="#fbf0d2"/><rect x="73" y="0" width="22" height="64" fill="#30181a"/><rect x="97" y="0" width="22" height="64" fill="#30181a"/><rect x="121" y="0" width="22" height="64" fill="#c2b99f"/><rect x="145" y="0" width="22" height="64" fill="#c2b99f"/><rect x="17.0" y="0" width="14" height="38" fill="#131211"/><rect x="20.0" y="14" width="8" height="17" fill="#b8963f"/><rect x="41.0" y="0" width="14" height="38" fill="#131211"/><rect x="44.0" y="14" width="8" height="17" fill="#b8963f"/><rect x="89.0" y="0" width="14" height="38" fill="#131211"/><rect x="92.0" y="14" width="8" height="17" fill="#b8963f"/><rect x="113.0" y="0" width="14" height="38" fill="#131211"/><rect x="116.0" y="14" width="8" height="17" fill="#b8963f"/><rect x="137.0" y="0" width="14" height="38" fill="#200f11"/></pattern></defs><rect width="100%" height="64" fill="url(#oct)"/>
+  </svg>
+</div>
+
+<main>
+<section class="paper section" id="features">
+  <div class="wrap">
+    <span class="kicker"></span>
+    <h2>What you can do</h2>
+    <ul class="feats">
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-hints.png" width="56" height="56" alt="" loading="lazy"><h3>Hints</h3></div>
+        <p>The piano hears your key. Keys that fit stay lit, the rest go darker and still play. One key glows: home. Three levels on the Hints button: III for the most help, II for less, I for a plain piano.</p></div>
+        <div class="pics"><div class="shot"><img src="img/01-play-by-light-1600.jpg" srcset="img/01-play-by-light-800.jpg 800w, img/01-play-by-light-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="The keys of the tune lit, the rest darker under wine felt, the home key glowing cream" loading="lazy" decoding="async"></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-ear.png" width="56" height="56" alt="" loading="lazy"><h3>Melody</h3></div>
+        <p>Sing or hum a tune on “pa pa pa” and get its notes. Play them back, fix a note, keep it as a song.</p></div>
+        <div class="pics"><div class="pair"><div class="shot"><img src="img/02-hum-a-tune-1600.jpg" srcset="img/02-hum-a-tune-800.jpg 800w, img/02-hum-a-tune-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="A sung tune as a gold line, then the same tune as notes" loading="lazy" decoding="async"></div><div class="shot"><img src="img/04-see-your-notes-1600.jpg" srcset="img/04-see-your-notes-800.jpg 800w, img/04-see-your-notes-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="" loading="lazy" decoding="async"></div></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-ear.png" width="56" height="56" alt="" loading="lazy"><h3>Match</h3></div>
+        <p>A friend plays a guitar or an accordion. Their notes light up on your keys, and the piano tunes itself to them.</p></div>
+        <div class="pics"><div class="shot"><img src="img/03-tunes-to-your-friend-1600.jpg" srcset="img/03-tunes-to-your-friend-800.jpg 800w, img/03-tunes-to-your-friend-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="A friend’s notes lit on the keys and the gold plate with the piano’s A" loading="lazy" decoding="async"></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-ear.png" width="56" height="56" alt="" loading="lazy"><h3>Solfège</h3></div>
+        <p>Sing, and your voice lights up the keys: your range, right on the keyboard. Play a key, sing it back; it turns gold when you land on it.</p></div>
+        <div class="pics"><div class="shot"><img src="img/10-sing-in-tune-1600.jpg" srcset="img/10-sing-in-tune-800.jpg 800w, img/10-sing-in-tune-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="A key turned bright gold when the voice lands on it" loading="lazy" decoding="async"></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-ear.png" width="56" height="56" alt="" loading="lazy"><h3>Tuner</h3></div>
+        <p>Guitar, ukulele, violin and 56 more. Pluck a string: tighten, loosen, gold. On to the next one by itself.</p></div>
+        <div class="pics"><div class="shot"><img src="img/06-tune-your-guitar-1600.jpg" srcset="img/06-tune-your-guitar-800.jpg 800w, img/06-tune-your-guitar-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="The Tuner with a guitar string: Tighten the string" loading="lazy" decoding="async"></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-rec.png" width="56" height="56" alt="" loading="lazy"><h3>Nothing gets lost</h3></div>
+        <p>Just played keeps your last ten minutes, even if you never tapped record: save the best part as a song. ● records from start to stop. Share a song as a sound file or a MIDI file. 12 classic pieces play themselves on the keys.</p></div>
+        <div class="pics"><div class="pair"><div class="shot"><img src="img/08-nothing-is-lost-1600.jpg" srcset="img/08-nothing-is-lost-800.jpg 800w, img/08-nothing-is-lost-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="Just played saved and trimmed; a classic piece playing itself on the keys" loading="lazy" decoding="async"></div><div class="shot"><img src="img/09-play-the-classics-1600.jpg" srcset="img/09-play-the-classics-800.jpg 800w, img/09-play-the-classics-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="" loading="lazy" decoding="async"></div></div></div>
+      </li>
+      <li class="feat">
+        <div class="words"><div class="feat-head"><img src="img/btn-instrument.png" width="56" height="56" alt="" loading="lazy"><h3>37 instruments</h3></div>
+        <p>From grand, upright and electric pianos, organ, accordion and voices to guitar, violin, flute, kalimba, handpan, music box and a drum machine, in a room, a hall or a church.</p></div>
+        <div class="pics"><div class="shot"><img src="img/07-pick-a-sound-1600.jpg" srcset="img/07-pick-a-sound-800.jpg 800w, img/07-pick-a-sound-1600.jpg 1600w" sizes="(min-width:900px) 40rem, calc(100vw - 2rem)" width="1600" height="754" alt="The instrument menu with rooms: off, room, hall, church" loading="lazy" decoding="async"></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="paper section" id="questions" style="padding-top:0">
+  <div class="wrap">
+    <div class="faq">
+      <span class="kicker"></span>
+      <h2>Questions</h2>
+      <details><summary><h3>Is there an iPhone app where I can sing and see the notes?</h3></summary><p>Yes. In Maska Piano tap <strong>Ear</strong>, then <strong>Melody</strong>, and sing on “pa pa pa”, one “pa” for each note. Your voice draws a gold line while you sing; when you stop, it turns into notes, dots you can see and hear. Play it back, slow it down, drag a note that landed wrong, and keep it with your songs. Rather not sing? Play the tune on a guitar or a flute near the phone.</p></details>
+      <details><summary><h3>I can hum a melody but can’t play. Can an app turn my humming into notes?</h3></summary><p>That’s what Melody is for. Sing the tune on “pa pa pa”, one “pa” for each note, even if you usually just hum it; humming works too if every note gets its own start. The tune plays back on the keys, so you can follow it and try it yourself, slower if you like.</p></details>
+      <details><summary><h3>Is there a piano app that tunes itself to my guitar or accordion?</h3></summary><p>Yes: Maska Piano’s <strong>Match</strong>. Let your friend play near the phone. Their notes light up on your keys, and in the pauses the piano tunes itself to their instrument when it sits 10 cents or more off, up to a quarter tone. A gold plate shows the piano’s A, like “A 432”, and the two of you play in tune together.</p></details>
+      <details><summary><h3>How do I play along with an instrument that is out of tune?</h3></summary><p>Tune the piano to it, not the other way round. In Maska Piano tap <strong>Ear</strong> › <strong>Match</strong> and let the instrument play a few notes. The piano follows its tuning, up to a quarter tone, and keeps it until you go back to normal tuning. A voice lights the notes but almost never retunes the piano.</p></details>
+      <details><summary><h3>Is there a piano app tuned to A 432 Hz?</h3></summary><p>Maska Piano sets its A anywhere from 415 to 453 Hz, tenths allowed: 432, 442, or 415 for baroque. Tap the A on the Tuner’s strip, type the number, tap ✓, and the whole piano takes that tuning. Match can also pick it up from an instrument that’s already tuned that way.</p></details>
+      <details><summary><h3>Can I tune my piano app to another instrument?</h3></summary><p>That’s Maska Piano’s <strong>Match</strong>. Let a friend play an accordion or a guitar near the phone. Each note they play lights up on your keys, and in the pauses the piano tunes itself to their instrument; a gold plate shows its A, like “A 432”. Then you play together. A voice lights the notes too, but almost never retunes the piano. To tune a string instrument to the piano instead, use the Tuner.</p></details>
+      <details><summary><h3>Does it have a guitar tuner? Ukulele? Violin?</h3></summary><p>Yes. The <strong>Tuner</strong> has 59 instruments and 166 tunings: guitar, bass, ukulele, violin, cello, mandolin, 12-string and more, with other tunings like Drop D or Low G. It walks you string by string, and the string’s note shows in gold on the piano. Pluck it and the Tuner tells you plainly: “Tighten the string” or “Loosen the string”. When it’s right, it turns gold, a soft note rings (on iPhone, a little buzz too), and it moves on to the next string by itself. “Any instrument” shows the nearest note, the cents and the Hz of any sound with a pitch, like a voice or a flute, and you can set the piano’s A from 415 to 453 Hz. You can also check a real piano, note by note.</p></details>
+      <details><summary><h3>Is there a piano app that shows which notes to play?</h3></summary><p>Maska Piano doesn’t tell you what to play; it shows you what fits. As you play, it hears the key you’re in, the family of notes your tune keeps coming home to, and keeps those piano keys lit. The ones that would clash go darker under felt and still play. After three different notes one key glows warm: the home note, where a tune feels finished. You choose the tune; the light shows you the smooth road.</p></details>
+      <details><summary><h3>Can I practice singing in tune?</h3></summary><p>Yes, with <strong>Solfège</strong>. Play a key and sing it back: it turns bright gold when your voice lands on the note. Or sing a row of notes in order, step by step. A soft light follows your voice along the piano keys. No grades, no red marks.</p></details>
+      <details><summary><h3>Can I see my vocal range?</h3></summary><p>Yes, on the keys themselves. In <strong>Solfège</strong> you sing, and your voice lights the real keys of a piano, from your lowest note to your highest.</p></details>
+      <details><summary><h3>Is it a piano lesson app?</h3></summary><p>No. There are no lessons, scores or streaks. It’s a piano you can play by ear from the first minute, with one finger if you like.</p></details>
+      <details><summary><h3>What instruments does it have?</h3></summary><p>37 instruments: grand, upright, soft and electric pianos, harpsichord, organ, harmonium, accordion, choir and four solo voices, guitar, ukulele, harp, zither, kalimba, violin, strings, double bass, bass guitar, flute, saxophone, trumpet, French horn, harmonica, celesta, marimba, vibraphone, glockenspiel, handpan, music box, soft pad, pluck, sub bass and a drum machine.</p></details>
+      <details><summary><h3>Does it have a metronome?</h3></summary><p>Yes, one you can see: a gold flash each bar, and a click if you want one.</p></details>
+      <details><summary><h3>Is there a piano app that keeps what I just played?</h3></summary><p>Yes. Maska Piano keeps your last ten minutes of playing in “Just played”, even if you never tapped record. Played something good and forgot to record? Open ▶ › Just played, choose how many minutes, tap <strong>Save</strong>, then drag the scissors in the editor to keep only the best part. It becomes a song of its own, and Just played stays as it was.</p></details>
+      <details><summary><h3>Can a piano app record automatically?</h3></summary><p>Maska Piano does. Everything you play is kept for ten minutes without pressing anything, on the device only. Save the part you want as a song, or tap ● to record from start to stop.</p></details>
+      <details><summary><h3>Can I record and share what I play?</h3></summary><p>Tap ● to record, or just play: your last ten minutes wait in “Just played”. Share a song as a sound file or a MIDI file, and open a MIDI file to play it on the keys.</p></details>
+      <details><summary><h3>Is it free? Does it need the internet? Are there ads or an account?</h3></summary><p>It’s free. No internet, no ads, no account, no subscription, nothing to buy inside. It works in Airplane Mode, and your songs stay on your device.</p></details>
+      <details><summary><h3>Is my voice recorded?</h3></summary><p>No. The microphone listens only while Ear is on. The sound is worked out on the device and then erased. Your voice is never kept or sent; only the notes are kept. See the <a href="privacy/">Privacy Policy</a>.</p></details>
+      <details><summary><h3>Which devices?</h3></summary><p>iPhone, held sideways, and iPad, any way up. iOS 26 or iPadOS 26, or later.</p></details>
+      <details><summary><h3>A home concert?</h3></summary><p>That’s the idea. Tune the guitar, let a friend play, sing the tune you’ve been humming all day, then play it yourself under the light, with one finger.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="close">
+  <div class="wrap">
+    <img class="icon" src="img/icon-256.png" width="72" height="72" alt="" loading="lazy">
+    <p class="name">Maska Piano</p>
+    <p><a class="store" href="https://apps.apple.com/app/id6839497445"><img class="badge" src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></p>
+    <footer>
+      <p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy Policy</a> &middot; <a href="mailto:maska.piano.app@gmail.com">maska.piano.app@gmail.com</a></p>
+    </footer>
+  </div>
+</section>
+</body></html>
