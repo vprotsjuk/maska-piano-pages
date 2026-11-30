@@ -339,11 +339,16 @@ h2{font:400 clamp(2.2rem,6.5vw,3.4rem)/1.05 var(--didot);margin:0 0 2.6rem}
 .close .icon{width:72px;height:72px;border-radius:16px;margin-bottom:1rem}
 .close .name{font:400 2.4rem/1 var(--didot);color:var(--gold);margin:0 0 1.6rem}
 footer{color:var(--ivory-dim);font-size:.95rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--rule-dark)}
-footer a{color:var(--ivory)}
+footer a{color:var(--ivory);display:inline-block;padding:.75rem 0}
 footer p{margin:.3rem 0}
+.hero{position:relative}
+.toplink{position:absolute;top:.6rem;right:.8rem;font:400 1.05rem/1 var(--didot);color:var(--ivory-dim);text-decoration:none;padding:.9rem .6rem}
+.toplink:hover{color:var(--gold)}
+@media (max-width:40rem){.hero{padding-top:4.2rem}.toplink{top:.4rem}}
 </style></head><body>
 
 <header class="hero">
+  <a class="toplink" href="guide/">The Piano Book</a>
   <div class="wrap">
     <img class="icon" src="img/icon-256.png" width="96" height="96" alt="">
     <h1>Maska Piano</h1>
@@ -443,7 +448,7 @@ footer p{margin:.3rem 0}
     <p class="name">Maska Piano</p>
     <p><a class="store" href="https://apps.apple.com/app/id6839497445"><img class="badge" src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></p>
     <footer>
-      <p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy Policy</a> &middot; <a href="mailto:maska.piano.app@gmail.com">maska.piano.app@gmail.com</a></p>
+      <p><a href="guide/">The Piano Book</a> &middot; <a href="support/">Support</a> &middot; <a href="privacy/">Privacy Policy</a> &middot; <a href="mailto:maska.piano.app@gmail.com">maska.piano.app@gmail.com</a></p>
     </footer>
   </div>
 </section>
