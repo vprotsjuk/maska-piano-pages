@@ -279,14 +279,14 @@ h1{font:400 clamp(3rem,11vw,5.6rem)/1 var(--didot);color:var(--gold);margin:0;le
 .cta{margin:1.8rem 0 2.4rem}
 .shot{background:var(--lacquer);border-radius:18px;overflow:hidden;border:1px solid var(--rule-dark)}
 .shot img{width:100%}
-.hero .shot{max-width:64rem;margin:0 auto;border-radius:20px 20px 0 0;border-bottom:0}
+.hero .shot{max-width:64rem;margin:0 auto;border-radius:20px}
 
 /* ---------- App Store badge: as supplied, never recoloured or animated ---------- */
 .store{display:inline-block;text-decoration:none;line-height:0}
 .badge{display:block;height:54px;width:auto}
 
 /* ---------- The keyboard band: one octave as the app lights it ---------- */
-.band{background:var(--lacquer);padding:0}
+.band{background:var(--lacquer);padding:clamp(1.5rem,4vw,3rem) 0 0}  /* lacquer between the screenshot's frame and the band */
 .band svg{display:block;width:100%;height:64px}
 
 /* ---------- Paper sections ---------- */
@@ -454,8 +454,8 @@ footer p{margin:.3rem 0}
     <p class="name">Maska Piano</p>
     <p><a class="store" href="https://apps.apple.com/app/id6839497445"><img class="badge" src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></p>
     <footer>
-      <p><a href="guide/">The Piano Book</a> &middot; <a href="support/">Support</a> &middot; <a href="privacy/">Privacy Policy</a> &middot; <a href="mailto:maska.piano.app@gmail.com">maska.piano.app@gmail.com</a></p>
-      <p>&copy; 2026 Vitalii Protsiuk</p>
+      <p><a href="./" aria-current="page">Home</a> &middot; <a href="guide/">The Book</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="support/">Support</a> &middot; <a href="credits/">Credits</a></p>
+      <p><a href="mailto:maska.piano.app@gmail.com?subject=Maska%20Piano">maska.piano.app@gmail.com</a></p><p>&copy; 2026 Vitalii Protsiuk</p>
     </footer>
   </div>
 </section>
