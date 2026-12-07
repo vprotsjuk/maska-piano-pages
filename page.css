@@ -65,6 +65,19 @@ strong{font-weight:600}
 .write ul{margin-bottom:1rem}
 .mail{font-size:1.1rem;font-weight:600}
 
+/* Questions: a crumb, each question with its answer, its place in the app and the Book, the App Store */
+.crumb{font-size:.95rem;color:var(--soft);margin:0 0 1.6rem}
+.crumb a{display:inline-block;padding:.6rem 0}
+.qa h2{font-size:clamp(1.45rem,4.4vw,1.75rem)}
+.qa .q{padding:0 0 .4rem;border-bottom:1px solid var(--rule)}
+.steps{padding-left:1.5rem}
+.where{font-size:.95rem;color:var(--soft);margin:0 0 .3rem}
+.where a,.get a{display:inline-block;padding:.5rem 0}
+.get{font-size:.95rem;margin:0 0 1.2rem}
+.cta{margin:2.6rem 0 0}
+.store{display:inline-block;text-decoration:none;line-height:0}
+.badge{display:block;height:54px;width:auto}
+
 /* ---------- the lacquer footer, as on Home ---------- */
 .close{background:var(--lacquer);color:var(--ivory);text-align:center;padding:3rem 1rem 2.4rem}
 .close .icon{display:block;width:56px;height:56px;border-radius:13px;margin:0 auto .8rem}
